@@ -1,0 +1,9 @@
+/*.gem
+/.bundle/
+/vendor/
+/pkg/
+/doc/
+/.yardoc/
+/coverage/
+Gemfile.lock
+.env

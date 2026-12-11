@@ -1,0 +1,8 @@
+--markup markdown
+--readme README.md
+--title "igaming-tools: Ruby client for the iGaming Tools API"
+--no-private
+lib/**/*.rb
+-
+CHANGELOG.md
+LICENSE
